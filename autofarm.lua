@@ -182,7 +182,6 @@ function Load_items()
 end
 
 
-
 function LoadResources()
     if #ingredients <= 0 then
         Notify('Load resources...')
